@@ -841,7 +841,7 @@ var modelRules = {
         "20-3.0": 100
     }
     },
-{name: "защёлка LIGHT mini Чёрный анод. (3.0)",
+{name: "Защёлка LIGHT mini Чёрный анод. (3.0)",
     weight: 0.210,
     type: "tube",
     tubeRules: {
